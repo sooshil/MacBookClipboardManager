@@ -1,0 +1,560 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		CD2489CF2E50A08800651460 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CD2489B82E50A08700651460 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CD2489BF2E50A08700651460;
+			remoteInfo = "Clipboard Manager";
+		};
+		CD2489D92E50A08800651460 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CD2489B82E50A08700651460 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CD2489BF2E50A08700651460;
+			remoteInfo = "Clipboard Manager";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CD2489C02E50A08700651460 /* Clipboard Manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Clipboard Manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD2489CE2E50A08800651460 /* Clipboard ManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Clipboard ManagerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD2489D82E50A08800651460 /* Clipboard ManagerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Clipboard ManagerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CD2489C22E50A08700651460 /* Clipboard Manager */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Clipboard Manager";
+			sourceTree = "<group>";
+		};
+		CD2489D12E50A08800651460 /* Clipboard ManagerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Clipboard ManagerTests";
+			sourceTree = "<group>";
+		};
+		CD2489DB2E50A08800651460 /* Clipboard ManagerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Clipboard ManagerUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CD2489BD2E50A08700651460 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD2489CB2E50A08800651460 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD2489D52E50A08800651460 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CD2489B72E50A08700651460 = {
+			isa = PBXGroup;
+			children = (
+				CD2489C22E50A08700651460 /* Clipboard Manager */,
+				CD2489D12E50A08800651460 /* Clipboard ManagerTests */,
+				CD2489DB2E50A08800651460 /* Clipboard ManagerUITests */,
+				CD2489C12E50A08700651460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CD2489C12E50A08700651460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CD2489C02E50A08700651460 /* Clipboard Manager.app */,
+				CD2489CE2E50A08800651460 /* Clipboard ManagerTests.xctest */,
+				CD2489D82E50A08800651460 /* Clipboard ManagerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CD2489BF2E50A08700651460 /* Clipboard Manager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD2489E22E50A08800651460 /* Build configuration list for PBXNativeTarget "Clipboard Manager" */;
+			buildPhases = (
+				CD2489BC2E50A08700651460 /* Sources */,
+				CD2489BD2E50A08700651460 /* Frameworks */,
+				CD2489BE2E50A08700651460 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CD2489C22E50A08700651460 /* Clipboard Manager */,
+			);
+			name = "Clipboard Manager";
+			packageProductDependencies = (
+			);
+			productName = "Clipboard Manager";
+			productReference = CD2489C02E50A08700651460 /* Clipboard Manager.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CD2489CD2E50A08800651460 /* Clipboard ManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD2489E52E50A08800651460 /* Build configuration list for PBXNativeTarget "Clipboard ManagerTests" */;
+			buildPhases = (
+				CD2489CA2E50A08800651460 /* Sources */,
+				CD2489CB2E50A08800651460 /* Frameworks */,
+				CD2489CC2E50A08800651460 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CD2489D02E50A08800651460 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CD2489D12E50A08800651460 /* Clipboard ManagerTests */,
+			);
+			name = "Clipboard ManagerTests";
+			packageProductDependencies = (
+			);
+			productName = "Clipboard ManagerTests";
+			productReference = CD2489CE2E50A08800651460 /* Clipboard ManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CD2489D72E50A08800651460 /* Clipboard ManagerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD2489E82E50A08800651460 /* Build configuration list for PBXNativeTarget "Clipboard ManagerUITests" */;
+			buildPhases = (
+				CD2489D42E50A08800651460 /* Sources */,
+				CD2489D52E50A08800651460 /* Frameworks */,
+				CD2489D62E50A08800651460 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CD2489DA2E50A08800651460 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CD2489DB2E50A08800651460 /* Clipboard ManagerUITests */,
+			);
+			name = "Clipboard ManagerUITests";
+			packageProductDependencies = (
+			);
+			productName = "Clipboard ManagerUITests";
+			productReference = CD2489D82E50A08800651460 /* Clipboard ManagerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CD2489B82E50A08700651460 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					CD2489BF2E50A08700651460 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					CD2489CD2E50A08800651460 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = CD2489BF2E50A08700651460;
+					};
+					CD2489D72E50A08800651460 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = CD2489BF2E50A08700651460;
+					};
+				};
+			};
+			buildConfigurationList = CD2489BB2E50A08700651460 /* Build configuration list for PBXProject "Clipboard Manager" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CD2489B72E50A08700651460;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CD2489C12E50A08700651460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CD2489BF2E50A08700651460 /* Clipboard Manager */,
+				CD2489CD2E50A08800651460 /* Clipboard ManagerTests */,
+				CD2489D72E50A08800651460 /* Clipboard ManagerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CD2489BE2E50A08700651460 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD2489CC2E50A08800651460 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD2489D62E50A08800651460 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CD2489BC2E50A08700651460 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD2489CA2E50A08800651460 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD2489D42E50A08800651460 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CD2489D02E50A08800651460 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CD2489BF2E50A08700651460 /* Clipboard Manager */;
+			targetProxy = CD2489CF2E50A08800651460 /* PBXContainerItemProxy */;
+		};
+		CD2489DA2E50A08800651460 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CD2489BF2E50A08700651460 /* Clipboard Manager */;
+			targetProxy = CD2489D92E50A08800651460 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CD2489E02E50A08800651460 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CD2489E12E50A08800651460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		CD2489E32E50A08800651460 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Clipboard Manager/Clipboard_Manager.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Clipboard-Manager-Info.plist";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "This app needs access to monitor clipboard changes to store clipboard history.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sukajee.Clipboard-Manager";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CD2489E42E50A08800651460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Clipboard Manager/Clipboard_Manager.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Clipboard-Manager-Info.plist";
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "This app needs access to monitor clipboard changes to store clipboard history.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sukajee.Clipboard-Manager";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CD2489E62E50A08800651460 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sukajee.Clipboard-ManagerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Clipboard Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Clipboard Manager";
+			};
+			name = Debug;
+		};
+		CD2489E72E50A08800651460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sukajee.Clipboard-ManagerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Clipboard Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Clipboard Manager";
+			};
+			name = Release;
+		};
+		CD2489E92E50A08800651460 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sukajee.Clipboard-ManagerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Clipboard Manager";
+			};
+			name = Debug;
+		};
+		CD2489EA2E50A08800651460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7SV3NT6668;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.sukajee.Clipboard-ManagerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Clipboard Manager";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CD2489BB2E50A08700651460 /* Build configuration list for PBXProject "Clipboard Manager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD2489E02E50A08800651460 /* Debug */,
+				CD2489E12E50A08800651460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CD2489E22E50A08800651460 /* Build configuration list for PBXNativeTarget "Clipboard Manager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD2489E32E50A08800651460 /* Debug */,
+				CD2489E42E50A08800651460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CD2489E52E50A08800651460 /* Build configuration list for PBXNativeTarget "Clipboard ManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD2489E62E50A08800651460 /* Debug */,
+				CD2489E72E50A08800651460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CD2489E82E50A08800651460 /* Build configuration list for PBXNativeTarget "Clipboard ManagerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD2489E92E50A08800651460 /* Debug */,
+				CD2489EA2E50A08800651460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CD2489B82E50A08700651460 /* Project object */;
+}
